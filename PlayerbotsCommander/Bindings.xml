@@ -1,0 +1,16 @@
+<Bindings>
+    <Binding name="PBC_TOGGLE" header="PLAYERBOTSCOMMANDER">PBC:Toggle()</Binding>
+    <Binding name="PBC_TOGGLEHUD">PBC:SetHUDShown(not PBC.db.showHUD)</Binding>
+    <Binding name="PBC_SCOPE_ALL">PBC:SelectScope("all")</Binding>
+    <Binding name="PBC_SCOPE_TANK">PBC:SelectScope("role", "TANK")</Binding>
+    <Binding name="PBC_SCOPE_HEALER">PBC:SelectScope("role", "HEALER")</Binding>
+    <Binding name="PBC_SCOPE_DPS">PBC:SelectScope("role", "DPS")</Binding>
+    <Binding name="PBC_SCOPE_MELEE">PBC:SelectScope("role", "MELEE")</Binding>
+    <Binding name="PBC_SCOPE_RANGED">PBC:SelectScope("role", "RANGED")</Binding>
+    <Binding name="PBC_FOLLOW">PBC:SendScope("follow")</Binding>
+    <Binding name="PBC_STAY">PBC:SendScope("stay")</Binding>
+    <Binding name="PBC_ATTACK">PBC:SendScope("attack")</Binding>
+    <Binding name="PBC_FLEE">PBC:SendScope("flee")</Binding>
+    <Binding name="PBC_ALLFOLLOW">PBC:SendGroup("follow")</Binding>
+    <Binding name="PBC_ALLATTACK">PBC:SendGroup("attack")</Binding>
+</Bindings>

@@ -1,0 +1,16 @@
+## Interface: 30300
+## Title: Playerbots Commander
+## Notes: Role-based control for AzerothCore mod-playerbots: compact HUD, per-role commands, boss tactics for every Classic/TBC/WotLK instance.
+## Version: 2.0.0
+## SavedVariables: PlayerbotsCommanderDB
+
+Core.lua
+Commands.lua
+Roles.lua
+Tactics.lua
+Encounters.lua
+Data\Raids.lua
+Data\Dungeons.lua
+UI.lua
+HUD.lua
+Minimap.lua
